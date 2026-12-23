@@ -29,9 +29,8 @@ This wrapper stays minimal: 5 pure Android framework Java source files with zero
 
 ---
 
-## Known Limitations
+## Known Limitation
 
-- **Gen 3 (Android 13) top bar / stripped notification shade:** If the firmware's SystemUI leaves a persistent shade-handle bar pinned above app windows, Android 13 does not allow unprivileged apps to hide or draw over it. The wrapper prevents its own UI from clipping under reported insets, but `com.olaelectric.olaevnavigation` manages its own separate window and cannot be forced fullscreen by this wrapper without modifying the target APK or firmware SystemUI config.
 - **First launch may fail:** Tap any destination tile again to retry.
 
 ---

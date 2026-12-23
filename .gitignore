@@ -1,0 +1,28 @@
+# Build outputs and compiled binaries
+build/
+*.apk
+*.idsig
+*.dex
+*.class
+
+# Signing keys (NEVER commit private keystores)
+*.jks
+*.keystore
+*.p12
+*.pfx
+
+# Local tooling / IDE / OS files
+local.properties
+.gradle/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+__pycache__/
+
+# Keep any local reverse-engineering artifacts out of git
+decompiled/
+dumps/
+*.dump
+*_hits.txt
+hmi_dex/
